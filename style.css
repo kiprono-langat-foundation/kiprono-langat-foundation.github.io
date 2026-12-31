@@ -79,18 +79,20 @@ header {
   display: inline-flex;
   align-items: center;
   background-color: var(--white);
-  padding: 6px 14px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: 2px solid var(--accent-bright);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
   text-decoration: none;
 }
 
 .brand-logo-wrap img {
-  height: 44px;
+  height: 64px;
   width: auto;
-  max-width: 240px;
+  max-width: 290px;
   display: block;
 }
+
 
 nav {
   display: flex;
@@ -307,10 +309,11 @@ footer strong, footer a {
     justify-content: space-between;
   }
 
-  .brand-logo-wrap img {
-    height: 50px;
-    max-width: 280px;
+    .brand-logo-wrap img {
+    height: 76px;
+    max-width: 340px;
   }
+
 
   .hero {
     padding: 84px 0 88px 0;
