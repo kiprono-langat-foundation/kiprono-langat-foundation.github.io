@@ -11,6 +11,7 @@
   --primary-mid: #166534;
   --accent: #d97706;        /* Warm Gold/Amber */
   --accent-bright: #fbbf24;
+  --whatsapp: #16a34a;      /* WhatsApp Green */
   --bg-light: #f8fafc;
   --text-dark: #0f172a;
   --text-muted: #334155;
@@ -42,23 +43,24 @@ body {
 .top-bar {
   background-color: #02170b;
   color: #cbd5e1;
-  font-size: 0.8rem;
-  padding: 6px 0;
+  font-size: 0.82rem;
+  padding: 7px 0;
   text-align: center;
   border-bottom: 1px solid rgba(251, 191, 36, 0.25);
-  letter-spacing: 0.3px;
 }
 
-.top-bar strong {
+.top-bar a {
   color: var(--accent-bright);
+  text-decoration: none;
+  font-weight: 700;
 }
 
-/* === PREMIUM STICKY HEADER & BRAND LOGO === */
+/* === PREMIUM STICKY HEADER & PICTURE LOGO === */
 header {
-  background: rgba(4, 36, 17, 0.97);
+  background: rgba(4, 36, 17, 0.98);
   backdrop-filter: blur(8px);
   color: var(--white);
-  padding: 14px 0;
+  padding: 12px 0;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -73,50 +75,21 @@ header {
   gap: 12px;
 }
 
-.brand {
-  display: flex;
+.brand-logo-wrap {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
+  background-color: var(--white);
+  padding: 6px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   text-decoration: none;
-  color: var(--white);
 }
 
-.brand-emblem {
-  width: 42px;
-  height: 42px;
-  background: linear-gradient(135deg, var(--accent-bright), var(--accent));
-  color: var(--primary-dark);
-  font-weight: 900;
-  font-size: 1.05rem;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  letter-spacing: 0.5px;
-  box-shadow: 0 2px 8px rgba(217, 119, 6, 0.4);
-  flex-shrink: 0;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-  text-align: left;
-}
-
-.brand-title {
-  font-size: 1.15rem;
-  font-weight: 800;
-  letter-spacing: 0.4px;
-  color: var(--white);
-}
-
-.brand-sub {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--accent-bright);
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+.brand-logo-wrap img {
+  height: 44px;
+  width: auto;
+  max-width: 240px;
+  display: block;
 }
 
 nav {
@@ -143,7 +116,7 @@ nav a.active {
   box-shadow: inset 0 -2px 0 var(--accent-bright);
 }
 
-/* === TANTALIZING HERO BANNER === */
+/* === HERO BANNER === */
 .hero {
   position: relative;
   background: radial-gradient(circle at top right, #1b6b3a 0%, var(--primary) 45%, var(--primary-dark) 100%);
@@ -151,18 +124,6 @@ nav a.active {
   padding: 58px 0 64px 0;
   text-align: center;
   overflow: hidden;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -80px;
-  right: -80px;
-  width: 280px;
-  height: 280px;
-  background: radial-gradient(circle, rgba(251, 191, 36, 0.16) 0%, transparent 70%);
-  border-radius: 50%;
-  pointer-events: none;
 }
 
 .hero-badge {
@@ -211,7 +172,7 @@ nav a.active {
   display: inline-block;
   width: 100%;
   max-width: 280px;
-  padding: 14px 26px;
+  padding: 14px 24px;
   font-size: 1rem;
   font-weight: 700;
   text-align: center;
@@ -224,6 +185,12 @@ nav a.active {
   background: linear-gradient(135deg, #f59e0b, var(--accent));
   color: #042411;
   box-shadow: 0 4px 14px rgba(217, 119, 6, 0.4);
+}
+
+.btn-whatsapp {
+  background-color: var(--whatsapp);
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
 }
 
 .btn-outline {
@@ -311,6 +278,13 @@ section {
   font-size: 0.98rem;
 }
 
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
 /* === FOOTER === */
 footer {
   background-color: var(--primary-dark);
@@ -321,8 +295,9 @@ footer {
   border-top: 3px solid var(--accent);
 }
 
-footer strong {
+footer strong, footer a {
   color: var(--white);
+  text-decoration: none;
 }
 
 /* === LAPTOP & TABLET SCALING === */
@@ -332,8 +307,9 @@ footer strong {
     justify-content: space-between;
   }
 
-  .brand-title {
-    font-size: 1.3rem;
+  .brand-logo-wrap img {
+    height: 50px;
+    max-width: 280px;
   }
 
   .hero {
@@ -348,9 +324,14 @@ footer strong {
     font-size: 1.18rem;
   }
 
-  .btn-group {
+  .btn-group, .contact-actions {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
+  }
+
+  .contact-actions {
+    justify-content: flex-start;
   }
 
   .btn {
