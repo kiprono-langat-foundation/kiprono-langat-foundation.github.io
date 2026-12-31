@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kiprono-langat-foundation.github.io</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kiprono-langat-foundation.github.io/about.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kiprono-langat-foundation.github.io/programs.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kiprono-langat-foundation.github.io/where-we-work.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kiprono-langat-foundation.github.io/contact.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>
